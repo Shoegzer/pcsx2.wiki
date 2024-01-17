@@ -61,6 +61,6 @@ Note the following optional CMake flags that are commonly used:
 
 ### Execute build
 
-`
-$ ninja
-`
+```
+ninja
+```

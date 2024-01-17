@@ -34,16 +34,16 @@ Note that dependencies tend to change over time, along with their required versi
 ### Clone repository
 
 ```
-$ git clone --recursive https://github.com/PCSX2/pcsx2.git
-$ cd pcsx2
+git clone --recursive https://github.com/PCSX2/pcsx2.git
+cd pcsx2
 ```
 
 ### Prepare build with CMake
 
 ```
-$ mkdir build
-$ cd build
-$ cmake -DCMAKE_C_COMPILER=<path_to_clang> -DCMAKE_CXX_COMPILER=<path_to_clang++> -DCMAKE_EXE_LINKER_FLAGS_INIT="-fuse-ld" -DCMAKE_MODULE_LINKER_FLAGS_INIT="-fuse-ld" -DCMAKE_SHARED_LINKER_FLAGS_INIT="-fuse-ld" -GNinja ..
+mkdir build
+cd build
+cmake -DCMAKE_C_COMPILER=<path_to_clang> -DCMAKE_CXX_COMPILER=<path_to_clang++> -DCMAKE_EXE_LINKER_FLAGS_INIT="-fuse-ld" -DCMAKE_MODULE_LINKER_FLAGS_INIT="-fuse-ld" -DCMAKE_SHARED_LINKER_FLAGS_INIT="-fuse-ld" -GNinja ..
 ```
 
 Note the following optional CMake flags that are commonly used:
